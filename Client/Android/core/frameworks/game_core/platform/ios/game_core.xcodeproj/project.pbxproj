@@ -1,0 +1,1103 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		D2211F661E1E589E00C9CA4F /* CCGameEnv.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D2211F5F1E1E589E00C9CA4F /* CCGameEnv.cpp */; };
+		D2211F671E1E589E00C9CA4F /* CCGameEnv.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D2211F5F1E1E589E00C9CA4F /* CCGameEnv.cpp */; };
+		D2211F681E1E589E00C9CA4F /* CCGameEnv.h in Headers */ = {isa = PBXBuildFile; fileRef = D2211F601E1E589E00C9CA4F /* CCGameEnv.h */; };
+		D2211F691E1E589E00C9CA4F /* CCGameLib.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D2211F611E1E589E00C9CA4F /* CCGameLib.cpp */; };
+		D2211F6A1E1E589E00C9CA4F /* CCGameLib.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D2211F611E1E589E00C9CA4F /* CCGameLib.cpp */; };
+		D2211F6B1E1E589E00C9CA4F /* CCGameLib.h in Headers */ = {isa = PBXBuildFile; fileRef = D2211F621E1E589E00C9CA4F /* CCGameLib.h */; };
+		D2211F6C1E1E589E00C9CA4F /* CCGameMain.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D2211F631E1E589E00C9CA4F /* CCGameMain.cpp */; };
+		D2211F6D1E1E589E00C9CA4F /* CCGameMain.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D2211F631E1E589E00C9CA4F /* CCGameMain.cpp */; };
+		D2211F6E1E1E589E00C9CA4F /* CCGameMain.h in Headers */ = {isa = PBXBuildFile; fileRef = D2211F641E1E589E00C9CA4F /* CCGameMain.h */; };
+		D2211F771E1E5EF100C9CA4F /* Bugly.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D2211F761E1E5EF100C9CA4F /* Bugly.framework */; };
+		D2211F7E1E1E668400C9CA4F /* BuglyLuaAgent.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D2211F791E1E668400C9CA4F /* BuglyLuaAgent.cpp */; };
+		D2211F7F1E1E668400C9CA4F /* CrashReport.mm in Sources */ = {isa = PBXBuildFile; fileRef = D2211F7C1E1E668400C9CA4F /* CrashReport.mm */; };
+		D2211F881E1E685100C9CA4F /* libBuglyAgent.a in Frameworks */ = {isa = PBXBuildFile; fileRef = D2211F871E1E685100C9CA4F /* libBuglyAgent.a */; };
+		D2211F8D1E1E6AA000C9CA4F /* CCLuaEngineExt.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D2211F8B1E1E6AA000C9CA4F /* CCLuaEngineExt.cpp */; };
+		D2211F8E1E1E6AA000C9CA4F /* CCLuaEngineExt.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D2211F8B1E1E6AA000C9CA4F /* CCLuaEngineExt.cpp */; };
+		D2211F8F1E1E6AA000C9CA4F /* CCLuaEngineExt.h in Headers */ = {isa = PBXBuildFile; fileRef = D2211F8C1E1E6AA000C9CA4F /* CCLuaEngineExt.h */; };
+		D22120591E1E718800C9CA4F /* FmodexManager.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D22120551E1E718800C9CA4F /* FmodexManager.cpp */; };
+		D221205C1E1E718800C9CA4F /* LuaHelper.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D22120571E1E718800C9CA4F /* LuaHelper.cpp */; };
+		D221205D1E1E718800C9CA4F /* LuaHelper.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D22120571E1E718800C9CA4F /* LuaHelper.cpp */; };
+		D221205E1E1E718800C9CA4F /* LuaHelper.h in Headers */ = {isa = PBXBuildFile; fileRef = D22120581E1E718800C9CA4F /* LuaHelper.h */; };
+		D22120751E1E725B00C9CA4F /* bufferevent_ratelim.c in Sources */ = {isa = PBXBuildFile; fileRef = D22120651E1E725B00C9CA4F /* bufferevent_ratelim.c */; };
+		D22120761E1E725B00C9CA4F /* evmap.c in Sources */ = {isa = PBXBuildFile; fileRef = D22120661E1E725B00C9CA4F /* evmap.c */; };
+		D22120771E1E725B00C9CA4F /* bufferevent_sock.c in Sources */ = {isa = PBXBuildFile; fileRef = D22120671E1E725B00C9CA4F /* bufferevent_sock.c */; };
+		D22120781E1E725B00C9CA4F /* bufferevent.c in Sources */ = {isa = PBXBuildFile; fileRef = D22120681E1E725B00C9CA4F /* bufferevent.c */; };
+		D22120791E1E725B00C9CA4F /* event.c in Sources */ = {isa = PBXBuildFile; fileRef = D22120691E1E725B00C9CA4F /* event.c */; };
+		D221207A1E1E725B00C9CA4F /* buffer.c in Sources */ = {isa = PBXBuildFile; fileRef = D221206A1E1E725B00C9CA4F /* buffer.c */; };
+		D221207B1E1E725B00C9CA4F /* evthread_pthread.c in Sources */ = {isa = PBXBuildFile; fileRef = D221206B1E1E725B00C9CA4F /* evthread_pthread.c */; };
+		D221207C1E1E725B00C9CA4F /* signal.c in Sources */ = {isa = PBXBuildFile; fileRef = D221206C1E1E725B00C9CA4F /* signal.c */; };
+		D221207D1E1E725B00C9CA4F /* poll.c in Sources */ = {isa = PBXBuildFile; fileRef = D221206D1E1E725B00C9CA4F /* poll.c */; };
+		D221207E1E1E725B00C9CA4F /* evthread.c in Sources */ = {isa = PBXBuildFile; fileRef = D221206E1E1E725B00C9CA4F /* evthread.c */; };
+		D221207F1E1E725B00C9CA4F /* evutil_rand.c in Sources */ = {isa = PBXBuildFile; fileRef = D221206F1E1E725B00C9CA4F /* evutil_rand.c */; };
+		D22120801E1E725B00C9CA4F /* evutil.c in Sources */ = {isa = PBXBuildFile; fileRef = D22120701E1E725B00C9CA4F /* evutil.c */; };
+		D22120811E1E725B00C9CA4F /* kqueue.c in Sources */ = {isa = PBXBuildFile; fileRef = D22120711E1E725B00C9CA4F /* kqueue.c */; };
+		D22120821E1E725B00C9CA4F /* log.c in Sources */ = {isa = PBXBuildFile; fileRef = D22120721E1E725B00C9CA4F /* log.c */; };
+		D22120831E1E725B00C9CA4F /* select.c in Sources */ = {isa = PBXBuildFile; fileRef = D22120731E1E725B00C9CA4F /* select.c */; };
+		D22120D51E1E752000C9CA4F /* libevent.a in Frameworks */ = {isa = PBXBuildFile; fileRef = D22120D41E1E752000C9CA4F /* libevent.a */; };
+		D22120D91E1E756D00C9CA4F /* libcrypto.a in Frameworks */ = {isa = PBXBuildFile; fileRef = D22120D61E1E756D00C9CA4F /* libcrypto.a */; };
+		D22120DA1E1E756D00C9CA4F /* libcurl.a in Frameworks */ = {isa = PBXBuildFile; fileRef = D22120D71E1E756D00C9CA4F /* libcurl.a */; };
+		D22120DB1E1E756D00C9CA4F /* libssl.a in Frameworks */ = {isa = PBXBuildFile; fileRef = D22120D81E1E756D00C9CA4F /* libssl.a */; };
+		D23B4F531E1E935100A0470E /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D23B4F521E1E935100A0470E /* Foundation.framework */; };
+		D23B4FA21E1E9CD800A0470E /* ApiForCocos2dx.mm in Sources */ = {isa = PBXBuildFile; fileRef = D23B4F991E1E9CD800A0470E /* ApiForCocos2dx.mm */; };
+		D23B4FA31E1E9CD800A0470E /* AudioRecoder.mm in Sources */ = {isa = PBXBuildFile; fileRef = D23B4F9B1E1E9CD800A0470E /* AudioRecoder.mm */; };
+		D23B4FA41E1E9CD800A0470E /* ISRDataHelper.m in Sources */ = {isa = PBXBuildFile; fileRef = D23B4F9D1E1E9CD800A0470E /* ISRDataHelper.m */; };
+		D23B4FA51E1E9CD800A0470E /* Speech.mm in Sources */ = {isa = PBXBuildFile; fileRef = D23B4F9F1E1E9CD800A0470E /* Speech.mm */; };
+		D23B4FA61E1E9CD800A0470E /* Webcam.mm in Sources */ = {isa = PBXBuildFile; fileRef = D23B4FA11E1E9CD800A0470E /* Webcam.mm */; };
+		D23B50661E1F8B9F00A0470E /* FmodexManager.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D23B50631E1F8B9F00A0470E /* FmodexManager.cpp */; };
+		D23B50671E1F8B9F00A0470E /* FmodexManager.h in Headers */ = {isa = PBXBuildFile; fileRef = D23B50641E1F8B9F00A0470E /* FmodexManager.h */; };
+		D23B506B1E1F8C5F00A0470E /* SmartSocket.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D23B50691E1F8C5F00A0470E /* SmartSocket.cpp */; };
+		D23B506C1E1F8C5F00A0470E /* SmartSocket.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D23B50691E1F8C5F00A0470E /* SmartSocket.cpp */; };
+		D23B506D1E1F8C5F00A0470E /* SmartSocket.h in Headers */ = {isa = PBXBuildFile; fileRef = D23B506A1E1F8C5F00A0470E /* SmartSocket.h */; };
+		D23B50771E1F8D5400A0470E /* GameTcpClient.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D23B506F1E1F8D5300A0470E /* GameTcpClient.cpp */; };
+		D23B50781E1F8D5400A0470E /* GameTcpClient.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D23B506F1E1F8D5300A0470E /* GameTcpClient.cpp */; };
+		D23B50791E1F8D5400A0470E /* GameTcpClient.h in Headers */ = {isa = PBXBuildFile; fileRef = D23B50701E1F8D5300A0470E /* GameTcpClient.h */; };
+		D23B507A1E1F8D5400A0470E /* TcpClientBase.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D23B50711E1F8D5300A0470E /* TcpClientBase.cpp */; };
+		D23B507B1E1F8D5400A0470E /* TcpClientBase.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D23B50711E1F8D5300A0470E /* TcpClientBase.cpp */; };
+		D23B507C1E1F8D5400A0470E /* TcpClientBase.h in Headers */ = {isa = PBXBuildFile; fileRef = D23B50721E1F8D5300A0470E /* TcpClientBase.h */; };
+		D23B507D1E1F8D5400A0470E /* TcpMessage.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D23B50731E1F8D5400A0470E /* TcpMessage.cpp */; };
+		D23B507E1E1F8D5400A0470E /* TcpMessage.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D23B50731E1F8D5400A0470E /* TcpMessage.cpp */; };
+		D23B507F1E1F8D5400A0470E /* TcpMessage.h in Headers */ = {isa = PBXBuildFile; fileRef = D23B50741E1F8D5400A0470E /* TcpMessage.h */; };
+		D23B50801E1F8D5400A0470E /* TcpPrerequires.h in Headers */ = {isa = PBXBuildFile; fileRef = D23B50751E1F8D5400A0470E /* TcpPrerequires.h */; };
+		D23B50811E1F8D5400A0470E /* TcpTask.h in Headers */ = {isa = PBXBuildFile; fileRef = D23B50761E1F8D5400A0470E /* TcpTask.h */; };
+		D23B50A41E1F8D5E00A0470E /* clmempool.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D23B50841E1F8D5D00A0470E /* clmempool.cpp */; };
+		D23B50A51E1F8D5E00A0470E /* clmempool.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D23B50841E1F8D5D00A0470E /* clmempool.cpp */; };
+		D23B50A61E1F8D5E00A0470E /* clmempool.h in Headers */ = {isa = PBXBuildFile; fileRef = D23B50851E1F8D5D00A0470E /* clmempool.h */; };
+		D23B50A71E1F8D5E00A0470E /* memdef.h in Headers */ = {isa = PBXBuildFile; fileRef = D23B50861E1F8D5D00A0470E /* memdef.h */; };
+		D23B50A81E1F8D5E00A0470E /* memmonitor.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D23B50871E1F8D5D00A0470E /* memmonitor.cpp */; };
+		D23B50A91E1F8D5E00A0470E /* memmonitor.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D23B50871E1F8D5D00A0470E /* memmonitor.cpp */; };
+		D23B50AA1E1F8D5E00A0470E /* memmonitor.h in Headers */ = {isa = PBXBuildFile; fileRef = D23B50881E1F8D5D00A0470E /* memmonitor.h */; };
+		D23B50AB1E1F8D5E00A0470E /* mempool.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D23B50891E1F8D5D00A0470E /* mempool.cpp */; };
+		D23B50AC1E1F8D5E00A0470E /* mempool.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D23B50891E1F8D5D00A0470E /* mempool.cpp */; };
+		D23B50AD1E1F8D5E00A0470E /* mempool.h in Headers */ = {isa = PBXBuildFile; fileRef = D23B508A1E1F8D5D00A0470E /* mempool.h */; };
+		D23B50AE1E1F8D5E00A0470E /* mempoolex.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D23B508B1E1F8D5D00A0470E /* mempoolex.cpp */; };
+		D23B50AF1E1F8D5E00A0470E /* mempoolex.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D23B508B1E1F8D5D00A0470E /* mempoolex.cpp */; };
+		D23B50B01E1F8D5E00A0470E /* mempoolex.h in Headers */ = {isa = PBXBuildFile; fileRef = D23B508C1E1F8D5D00A0470E /* mempoolex.h */; };
+		D23B50B11E1F8D5E00A0470E /* msgmem.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D23B508D1E1F8D5D00A0470E /* msgmem.cpp */; };
+		D23B50B21E1F8D5E00A0470E /* msgmem.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D23B508D1E1F8D5D00A0470E /* msgmem.cpp */; };
+		D23B50B31E1F8D5E00A0470E /* msgmem.h in Headers */ = {isa = PBXBuildFile; fileRef = D23B508E1E1F8D5D00A0470E /* msgmem.h */; };
+		D23B50B41E1F8D5E00A0470E /* semaphore.h in Headers */ = {isa = PBXBuildFile; fileRef = D23B50901E1F8D5D00A0470E /* semaphore.h */; };
+		D23B50B51E1F8D5E00A0470E /* pisocket.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D23B50921E1F8D5D00A0470E /* pisocket.cpp */; };
+		D23B50B61E1F8D5E00A0470E /* pisocket.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D23B50921E1F8D5D00A0470E /* pisocket.cpp */; };
+		D23B50B71E1F8D5E00A0470E /* pisocket.h in Headers */ = {isa = PBXBuildFile; fileRef = D23B50931E1F8D5D00A0470E /* pisocket.h */; };
+		D23B50B81E1F8D5E00A0470E /* pisocketex.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D23B50941E1F8D5D00A0470E /* pisocketex.cpp */; };
+		D23B50B91E1F8D5E00A0470E /* pisocketex.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D23B50941E1F8D5D00A0470E /* pisocketex.cpp */; };
+		D23B50BA1E1F8D5E00A0470E /* pisocketex.h in Headers */ = {isa = PBXBuildFile; fileRef = D23B50951E1F8D5D00A0470E /* pisocketex.h */; };
+		D23B50BB1E1F8D5E00A0470E /* system.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D23B50961E1F8D5D00A0470E /* system.cpp */; };
+		D23B50BC1E1F8D5E00A0470E /* system.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D23B50961E1F8D5D00A0470E /* system.cpp */; };
+		D23B50BD1E1F8D5E00A0470E /* system.h in Headers */ = {isa = PBXBuildFile; fileRef = D23B50971E1F8D5D00A0470E /* system.h */; };
+		D23B50BE1E1F8D5E00A0470E /* systemex.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D23B50981E1F8D5D00A0470E /* systemex.cpp */; };
+		D23B50BF1E1F8D5E00A0470E /* systemex.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D23B50981E1F8D5D00A0470E /* systemex.cpp */; };
+		D23B50C01E1F8D5E00A0470E /* event.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D23B509A1E1F8D5D00A0470E /* event.cpp */; };
+		D23B50C11E1F8D5E00A0470E /* event.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D23B509A1E1F8D5D00A0470E /* event.cpp */; };
+		D23B50C21E1F8D5E00A0470E /* event.h in Headers */ = {isa = PBXBuildFile; fileRef = D23B509B1E1F8D5D00A0470E /* event.h */; };
+		D23B50C31E1F8D5E00A0470E /* mutex.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D23B509C1E1F8D5D00A0470E /* mutex.cpp */; };
+		D23B50C41E1F8D5E00A0470E /* mutex.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D23B509C1E1F8D5D00A0470E /* mutex.cpp */; };
+		D23B50C51E1F8D5E00A0470E /* mutex.h in Headers */ = {isa = PBXBuildFile; fileRef = D23B509D1E1F8D5D00A0470E /* mutex.h */; };
+		D23B50C61E1F8D5E00A0470E /* semaphore.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D23B509E1E1F8D5D00A0470E /* semaphore.cpp */; };
+		D23B50C71E1F8D5E00A0470E /* semaphore.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D23B509E1E1F8D5D00A0470E /* semaphore.cpp */; };
+		D23B50C81E1F8D5E00A0470E /* semaphore.h in Headers */ = {isa = PBXBuildFile; fileRef = D23B509F1E1F8D5D00A0470E /* semaphore.h */; };
+		D23B50C91E1F8D5E00A0470E /* thread.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D23B50A01E1F8D5E00A0470E /* thread.cpp */; };
+		D23B50CA1E1F8D5E00A0470E /* thread.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D23B50A01E1F8D5E00A0470E /* thread.cpp */; };
+		D23B50CB1E1F8D5E00A0470E /* thread.h in Headers */ = {isa = PBXBuildFile; fileRef = D23B50A11E1F8D5E00A0470E /* thread.h */; };
+		D23B50CC1E1F8D5E00A0470E /* threadqueue.h in Headers */ = {isa = PBXBuildFile; fileRef = D23B50A21E1F8D5E00A0470E /* threadqueue.h */; };
+		D23B50CD1E1F8D5E00A0470E /* raobjlist.h in Headers */ = {isa = PBXBuildFile; fileRef = D23B50A31E1F8D5E00A0470E /* raobjlist.h */; };
+		D23B50D71E1F8D7B00A0470E /* lua_cocos2dx_gamecore.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D23B50D51E1F8D7B00A0470E /* lua_cocos2dx_gamecore.cpp */; };
+		D23B50D81E1F8D7B00A0470E /* lua_cocos2dx_gamecore.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D23B50D51E1F8D7B00A0470E /* lua_cocos2dx_gamecore.cpp */; };
+		D23B50D91E1F8D7B00A0470E /* lua_cocos2dx_gamecore.hpp in Headers */ = {isa = PBXBuildFile; fileRef = D23B50D61E1F8D7B00A0470E /* lua_cocos2dx_gamecore.hpp */; };
+		D23B518A1E1F8D9800A0470E /* CCGameDevice.h in Headers */ = {isa = PBXBuildFile; fileRef = D23B513B1E1F8D9800A0470E /* CCGameDevice.h */; };
+		D23B519D1E1F8D9800A0470E /* CCGameDevice-ios.mm in Sources */ = {isa = PBXBuildFile; fileRef = D23B514A1E1F8D9800A0470E /* CCGameDevice-ios.mm */; };
+		D23B51A01E1F8D9800A0470E /* Reachability.m in Sources */ = {isa = PBXBuildFile; fileRef = D23B514F1E1F8D9800A0470E /* Reachability.m */; };
+		D23B51A31E1F8D9800A0470E /* CCGameDevice-mac.mm in Sources */ = {isa = PBXBuildFile; fileRef = D23B51611E1F8D9800A0470E /* CCGameDevice-mac.mm */; };
+		D271E9532005B94B00C54A6B /* UtilIDFA.mm in Sources */ = {isa = PBXBuildFile; fileRef = D271E9522005B94B00C54A6B /* UtilIDFA.mm */; };
+		D285266E1E66E20C004BD79C /* libcrypto.a in Frameworks */ = {isa = PBXBuildFile; fileRef = D285266B1E66E20C004BD79C /* libcrypto.a */; };
+		D285266F1E66E20C004BD79C /* libcurl.a in Frameworks */ = {isa = PBXBuildFile; fileRef = D285266C1E66E20C004BD79C /* libcurl.a */; };
+		D28526701E66E20C004BD79C /* libssl.a in Frameworks */ = {isa = PBXBuildFile; fileRef = D285266D1E66E20C004BD79C /* libssl.a */; };
+		D28E6EBE1FB1E3460088DE3E /* SdkBase.mm in Sources */ = {isa = PBXBuildFile; fileRef = D28E6EBD1FB1E3460088DE3E /* SdkBase.mm */; };
+		D28E6EC31FB1EA7E0088DE3E /* AppGame.mm in Sources */ = {isa = PBXBuildFile; fileRef = D28E6EC21FB1EA7E0088DE3E /* AppGame.mm */; };
+		D293B6021F3089980066B5DC /* iflyMSC.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D23B4F541E1E938300A0470E /* iflyMSC.framework */; };
+		D2A298351F448AB800564FFE /* CCGameDownload.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D2A298331F448AB800564FFE /* CCGameDownload.cpp */; };
+		D2A298361F448AB800564FFE /* CCGameDownload.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D2A298331F448AB800564FFE /* CCGameDownload.cpp */; };
+		D2A298371F448AB800564FFE /* CCGameDownload.h in Headers */ = {isa = PBXBuildFile; fileRef = D2A298341F448AB800564FFE /* CCGameDownload.h */; };
+		D2B8C9C91E5ED529004DA6E3 /* ResourcesDecode.h in Headers */ = {isa = PBXBuildFile; fileRef = D2B8C9C71E5ED529004DA6E3 /* ResourcesDecode.h */; };
+		D2B8C9CD1E5ED571004DA6E3 /* ResourcesDecode.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D2B8C9CC1E5ED571004DA6E3 /* ResourcesDecode.cpp */; };
+		D2B8C9CE1E5ED571004DA6E3 /* ResourcesDecode.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D2B8C9CC1E5ED571004DA6E3 /* ResourcesDecode.cpp */; };
+		D2BAC6C31FB2996000E22EF9 /* ApiForCocos2dx.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = D23B4F981E1E9CD800A0470E /* ApiForCocos2dx.h */; };
+		D2BAC6C41FB2998200E22EF9 /* CCGameMain.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = D2211F641E1E589E00C9CA4F /* CCGameMain.h */; };
+		D2BAC6C51FB2998C00E22EF9 /* CCGameEnv.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = D2211F601E1E589E00C9CA4F /* CCGameEnv.h */; };
+		D2BAC6C61FB2999900E22EF9 /* CCLuaEngineExt.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = D2211F8C1E1E6AA000C9CA4F /* CCLuaEngineExt.h */; };
+		D2BAC6C71FB299A300E22EF9 /* CCGameLib.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = D2211F621E1E589E00C9CA4F /* CCGameLib.h */; };
+		D2BAC6C81FB299AB00E22EF9 /* LuaHelper.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = D22120581E1E718800C9CA4F /* LuaHelper.h */; };
+		D2C9FF641EF7B0FD003F925E /* md5.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D2C9FF621EF7B0FD003F925E /* md5.cpp */; };
+		D2C9FF651EF7B0FD003F925E /* md5.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D2C9FF621EF7B0FD003F925E /* md5.cpp */; };
+		D2C9FF661EF7B0FD003F925E /* md5.h in Headers */ = {isa = PBXBuildFile; fileRef = D2C9FF631EF7B0FD003F925E /* md5.h */; };
+		D2F994741EFA7B4800CAEC19 /* game_core.h in Headers */ = {isa = PBXBuildFile; fileRef = D2F994731EFA7B4800CAEC19 /* game_core.h */; };
+		D72850CA1E2332C9007AACC3 /* SkeletonCache.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D72850C81E2332C9007AACC3 /* SkeletonCache.cpp */; };
+		D72850CB1E2332C9007AACC3 /* SkeletonCache.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D72850C81E2332C9007AACC3 /* SkeletonCache.cpp */; };
+		D72850CC1E2332C9007AACC3 /* SkeletonCache.h in Headers */ = {isa = PBXBuildFile; fileRef = D72850C91E2332C9007AACC3 /* SkeletonCache.h */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		D2211F021E1E4EA300C9CA4F /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = include;
+			dstSubfolderSpec = 16;
+			files = (
+				D2BAC6C81FB299AB00E22EF9 /* LuaHelper.h in CopyFiles */,
+				D2BAC6C71FB299A300E22EF9 /* CCGameLib.h in CopyFiles */,
+				D2BAC6C61FB2999900E22EF9 /* CCLuaEngineExt.h in CopyFiles */,
+				D2BAC6C51FB2998C00E22EF9 /* CCGameEnv.h in CopyFiles */,
+				D2BAC6C41FB2998200E22EF9 /* CCGameMain.h in CopyFiles */,
+				D2BAC6C31FB2996000E22EF9 /* ApiForCocos2dx.h in CopyFiles */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		D21F67DB1FB341B7005462D1 /* sy_func_all_t.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = sy_func_all_t.h; path = shell/sy_func_all_t.h; sourceTree = "<group>"; };
+		D2211F041E1E4EA300C9CA4F /* libgame_core iOS.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libgame_core iOS.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		D2211F141E1E50C700C9CA4F /* libgame_core Mac.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libgame_core Mac.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		D2211F5F1E1E589E00C9CA4F /* CCGameEnv.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = CCGameEnv.cpp; path = ../../game_core/ccapi/CCGameEnv.cpp; sourceTree = "<group>"; };
+		D2211F601E1E589E00C9CA4F /* CCGameEnv.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = CCGameEnv.h; path = ../../game_core/ccapi/CCGameEnv.h; sourceTree = "<group>"; };
+		D2211F611E1E589E00C9CA4F /* CCGameLib.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = CCGameLib.cpp; path = ../../game_core/ccapi/CCGameLib.cpp; sourceTree = "<group>"; };
+		D2211F621E1E589E00C9CA4F /* CCGameLib.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = CCGameLib.h; path = ../../game_core/ccapi/CCGameLib.h; sourceTree = "<group>"; };
+		D2211F631E1E589E00C9CA4F /* CCGameMain.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = CCGameMain.cpp; path = ../../game_core/ccapi/CCGameMain.cpp; sourceTree = "<group>"; };
+		D2211F641E1E589E00C9CA4F /* CCGameMain.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = CCGameMain.h; path = ../../game_core/ccapi/CCGameMain.h; sourceTree = "<group>"; };
+		D2211F761E1E5EF100C9CA4F /* Bugly.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Bugly.framework; path = ../../thirdparty/bugly/ios/Bugly.framework; sourceTree = "<group>"; };
+		D2211F791E1E668400C9CA4F /* BuglyLuaAgent.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = BuglyLuaAgent.cpp; path = ../../game_core/thirdparty/bugly/ios/BuglyLuaAgent.cpp; sourceTree = "<group>"; };
+		D2211F7A1E1E668400C9CA4F /* BuglyLuaAgent.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = BuglyLuaAgent.h; path = ../../game_core/thirdparty/bugly/ios/BuglyLuaAgent.h; sourceTree = "<group>"; };
+		D2211F7B1E1E668400C9CA4F /* CrashReport.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = CrashReport.h; path = ../../game_core/thirdparty/bugly/ios/CrashReport.h; sourceTree = "<group>"; };
+		D2211F7C1E1E668400C9CA4F /* CrashReport.mm */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.objcpp; name = CrashReport.mm; path = ../../game_core/thirdparty/bugly/ios/CrashReport.mm; sourceTree = "<group>"; };
+		D2211F871E1E685100C9CA4F /* libBuglyAgent.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = libBuglyAgent.a; path = ../../game_core/thirdparty/bugly/ios/libBuglyAgent.a; sourceTree = "<group>"; };
+		D2211F8B1E1E6AA000C9CA4F /* CCLuaEngineExt.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = CCLuaEngineExt.cpp; path = ../../game_core/ccapi/CCLuaEngineExt.cpp; sourceTree = "<group>"; };
+		D2211F8C1E1E6AA000C9CA4F /* CCLuaEngineExt.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = CCLuaEngineExt.h; path = ../../game_core/ccapi/CCLuaEngineExt.h; sourceTree = "<group>"; };
+		D22120551E1E718800C9CA4F /* FmodexManager.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = FmodexManager.cpp; path = ../../game_core/ccapi/FmodexManager.cpp; sourceTree = "<group>"; };
+		D22120561E1E718800C9CA4F /* FmodexManager.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = FmodexManager.h; path = ../../game_core/ccapi/FmodexManager.h; sourceTree = "<group>"; };
+		D22120571E1E718800C9CA4F /* LuaHelper.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = LuaHelper.cpp; path = ../../game_core/ccapi/LuaHelper.cpp; sourceTree = "<group>"; };
+		D22120581E1E718800C9CA4F /* LuaHelper.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = LuaHelper.h; path = ../../game_core/ccapi/LuaHelper.h; sourceTree = "<group>"; };
+		D22120651E1E725B00C9CA4F /* bufferevent_ratelim.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = bufferevent_ratelim.c; path = libevent/prebuilt/mac/bufferevent_ratelim.c; sourceTree = "<group>"; };
+		D22120661E1E725B00C9CA4F /* evmap.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = evmap.c; path = libevent/prebuilt/mac/evmap.c; sourceTree = "<group>"; };
+		D22120671E1E725B00C9CA4F /* bufferevent_sock.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = bufferevent_sock.c; path = libevent/prebuilt/mac/bufferevent_sock.c; sourceTree = "<group>"; };
+		D22120681E1E725B00C9CA4F /* bufferevent.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = bufferevent.c; path = libevent/prebuilt/mac/bufferevent.c; sourceTree = "<group>"; };
+		D22120691E1E725B00C9CA4F /* event.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = event.c; path = libevent/prebuilt/mac/event.c; sourceTree = "<group>"; };
+		D221206A1E1E725B00C9CA4F /* buffer.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = buffer.c; path = libevent/prebuilt/mac/buffer.c; sourceTree = "<group>"; };
+		D221206B1E1E725B00C9CA4F /* evthread_pthread.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = evthread_pthread.c; path = libevent/prebuilt/mac/evthread_pthread.c; sourceTree = "<group>"; };
+		D221206C1E1E725B00C9CA4F /* signal.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = signal.c; path = libevent/prebuilt/mac/signal.c; sourceTree = "<group>"; };
+		D221206D1E1E725B00C9CA4F /* poll.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = poll.c; path = libevent/prebuilt/mac/poll.c; sourceTree = "<group>"; };
+		D221206E1E1E725B00C9CA4F /* evthread.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = evthread.c; path = libevent/prebuilt/mac/evthread.c; sourceTree = "<group>"; };
+		D221206F1E1E725B00C9CA4F /* evutil_rand.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = evutil_rand.c; path = libevent/prebuilt/mac/evutil_rand.c; sourceTree = "<group>"; };
+		D22120701E1E725B00C9CA4F /* evutil.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = evutil.c; path = libevent/prebuilt/mac/evutil.c; sourceTree = "<group>"; };
+		D22120711E1E725B00C9CA4F /* kqueue.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = kqueue.c; path = libevent/prebuilt/mac/kqueue.c; sourceTree = "<group>"; };
+		D22120721E1E725B00C9CA4F /* log.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = log.c; path = libevent/prebuilt/mac/log.c; sourceTree = "<group>"; };
+		D22120731E1E725B00C9CA4F /* select.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = select.c; path = libevent/prebuilt/mac/select.c; sourceTree = "<group>"; };
+		D22120D41E1E752000C9CA4F /* libevent.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = libevent.a; path = ../../thirdparty/libevent/prebuilt/ios/libevent.a; sourceTree = "<group>"; };
+		D22120D61E1E756D00C9CA4F /* libcrypto.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = libcrypto.a; path = ../../thirdparty/curl/prebuilt/ios/libcrypto.a; sourceTree = "<group>"; };
+		D22120D71E1E756D00C9CA4F /* libcurl.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = libcurl.a; path = ../../thirdparty/curl/prebuilt/ios/libcurl.a; sourceTree = "<group>"; };
+		D22120D81E1E756D00C9CA4F /* libssl.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = libssl.a; path = ../../thirdparty/curl/prebuilt/ios/libssl.a; sourceTree = "<group>"; };
+		D22120DC1E1E759100C9CA4F /* libfmodexL_iphoneos.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = libfmodexL_iphoneos.a; path = ../../thirdparty/fmodex/prebuilt/ios/libfmodexL_iphoneos.a; sourceTree = "<group>"; };
+		D22120DD1E1E759100C9CA4F /* libfmodexL_iphonesimulator.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = libfmodexL_iphonesimulator.a; path = ../../thirdparty/fmodex/prebuilt/ios/libfmodexL_iphonesimulator.a; sourceTree = "<group>"; };
+		D23B4F521E1E935100A0470E /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
+		D23B4F541E1E938300A0470E /* iflyMSC.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = iflyMSC.framework; path = ../../thirdparty/frameworks/iflyMSC.framework; sourceTree = "<group>"; };
+		D23B4F981E1E9CD800A0470E /* ApiForCocos2dx.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ApiForCocos2dx.h; sourceTree = "<group>"; };
+		D23B4F991E1E9CD800A0470E /* ApiForCocos2dx.mm */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.objcpp; path = ApiForCocos2dx.mm; sourceTree = "<group>"; };
+		D23B4F9A1E1E9CD800A0470E /* AudioRecoder.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = AudioRecoder.h; sourceTree = "<group>"; };
+		D23B4F9B1E1E9CD800A0470E /* AudioRecoder.mm */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.objcpp; path = AudioRecoder.mm; sourceTree = "<group>"; };
+		D23B4F9C1E1E9CD800A0470E /* ISRDataHelper.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ISRDataHelper.h; sourceTree = "<group>"; };
+		D23B4F9D1E1E9CD800A0470E /* ISRDataHelper.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = ISRDataHelper.m; sourceTree = "<group>"; };
+		D23B4F9E1E1E9CD800A0470E /* Speech.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Speech.h; sourceTree = "<group>"; };
+		D23B4F9F1E1E9CD800A0470E /* Speech.mm */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.objcpp; path = Speech.mm; sourceTree = "<group>"; };
+		D23B4FA01E1E9CD800A0470E /* Webcam.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Webcam.h; sourceTree = "<group>"; };
+		D23B4FA11E1E9CD800A0470E /* Webcam.mm */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.objcpp; path = Webcam.mm; sourceTree = "<group>"; };
+		D23B50631E1F8B9F00A0470E /* FmodexManager.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = FmodexManager.cpp; sourceTree = "<group>"; };
+		D23B50641E1F8B9F00A0470E /* FmodexManager.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = FmodexManager.h; sourceTree = "<group>"; };
+		D23B50691E1F8C5F00A0470E /* SmartSocket.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = SmartSocket.cpp; sourceTree = "<group>"; };
+		D23B506A1E1F8C5F00A0470E /* SmartSocket.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SmartSocket.h; sourceTree = "<group>"; };
+		D23B506F1E1F8D5300A0470E /* GameTcpClient.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = GameTcpClient.cpp; sourceTree = "<group>"; };
+		D23B50701E1F8D5300A0470E /* GameTcpClient.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = GameTcpClient.h; sourceTree = "<group>"; };
+		D23B50711E1F8D5300A0470E /* TcpClientBase.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = TcpClientBase.cpp; sourceTree = "<group>"; };
+		D23B50721E1F8D5300A0470E /* TcpClientBase.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TcpClientBase.h; sourceTree = "<group>"; };
+		D23B50731E1F8D5400A0470E /* TcpMessage.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = TcpMessage.cpp; sourceTree = "<group>"; };
+		D23B50741E1F8D5400A0470E /* TcpMessage.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TcpMessage.h; sourceTree = "<group>"; };
+		D23B50751E1F8D5400A0470E /* TcpPrerequires.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TcpPrerequires.h; sourceTree = "<group>"; };
+		D23B50761E1F8D5400A0470E /* TcpTask.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TcpTask.h; sourceTree = "<group>"; };
+		D23B50841E1F8D5D00A0470E /* clmempool.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = clmempool.cpp; sourceTree = "<group>"; };
+		D23B50851E1F8D5D00A0470E /* clmempool.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = clmempool.h; sourceTree = "<group>"; };
+		D23B50861E1F8D5D00A0470E /* memdef.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = memdef.h; sourceTree = "<group>"; };
+		D23B50871E1F8D5D00A0470E /* memmonitor.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = memmonitor.cpp; sourceTree = "<group>"; };
+		D23B50881E1F8D5D00A0470E /* memmonitor.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = memmonitor.h; sourceTree = "<group>"; };
+		D23B50891E1F8D5D00A0470E /* mempool.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = mempool.cpp; sourceTree = "<group>"; };
+		D23B508A1E1F8D5D00A0470E /* mempool.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = mempool.h; sourceTree = "<group>"; };
+		D23B508B1E1F8D5D00A0470E /* mempoolex.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = mempoolex.cpp; sourceTree = "<group>"; };
+		D23B508C1E1F8D5D00A0470E /* mempoolex.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = mempoolex.h; sourceTree = "<group>"; };
+		D23B508D1E1F8D5D00A0470E /* msgmem.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = msgmem.cpp; sourceTree = "<group>"; };
+		D23B508E1E1F8D5D00A0470E /* msgmem.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = msgmem.h; sourceTree = "<group>"; };
+		D23B50901E1F8D5D00A0470E /* semaphore.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = semaphore.h; sourceTree = "<group>"; };
+		D23B50921E1F8D5D00A0470E /* pisocket.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = pisocket.cpp; sourceTree = "<group>"; };
+		D23B50931E1F8D5D00A0470E /* pisocket.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = pisocket.h; sourceTree = "<group>"; };
+		D23B50941E1F8D5D00A0470E /* pisocketex.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = pisocketex.cpp; sourceTree = "<group>"; };
+		D23B50951E1F8D5D00A0470E /* pisocketex.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = pisocketex.h; sourceTree = "<group>"; };
+		D23B50961E1F8D5D00A0470E /* system.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = system.cpp; sourceTree = "<group>"; };
+		D23B50971E1F8D5D00A0470E /* system.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = system.h; sourceTree = "<group>"; };
+		D23B50981E1F8D5D00A0470E /* systemex.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = systemex.cpp; sourceTree = "<group>"; };
+		D23B509A1E1F8D5D00A0470E /* event.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = event.cpp; sourceTree = "<group>"; };
+		D23B509B1E1F8D5D00A0470E /* event.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = event.h; sourceTree = "<group>"; };
+		D23B509C1E1F8D5D00A0470E /* mutex.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = mutex.cpp; sourceTree = "<group>"; };
+		D23B509D1E1F8D5D00A0470E /* mutex.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = mutex.h; sourceTree = "<group>"; };
+		D23B509E1E1F8D5D00A0470E /* semaphore.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = semaphore.cpp; sourceTree = "<group>"; };
+		D23B509F1E1F8D5D00A0470E /* semaphore.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = semaphore.h; sourceTree = "<group>"; };
+		D23B50A01E1F8D5E00A0470E /* thread.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = thread.cpp; sourceTree = "<group>"; };
+		D23B50A11E1F8D5E00A0470E /* thread.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = thread.h; sourceTree = "<group>"; };
+		D23B50A21E1F8D5E00A0470E /* threadqueue.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = threadqueue.h; sourceTree = "<group>"; };
+		D23B50A31E1F8D5E00A0470E /* raobjlist.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = raobjlist.h; sourceTree = "<group>"; };
+		D23B50D01E1F8D7B00A0470E /* CCGameLib.lua */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = CCGameLib.lua; sourceTree = "<group>"; };
+		D23B50D11E1F8D7B00A0470E /* FmodexManager.lua */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = FmodexManager.lua; sourceTree = "<group>"; };
+		D23B50D21E1F8D7B00A0470E /* GameDevice.lua */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = GameDevice.lua; sourceTree = "<group>"; };
+		D23B50D31E1F8D7B00A0470E /* lua_cocos2dx_gamecore_api.lua */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = lua_cocos2dx_gamecore_api.lua; sourceTree = "<group>"; };
+		D23B50D41E1F8D7B00A0470E /* SmartSocket.lua */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = SmartSocket.lua; sourceTree = "<group>"; };
+		D23B50D51E1F8D7B00A0470E /* lua_cocos2dx_gamecore.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = lua_cocos2dx_gamecore.cpp; sourceTree = "<group>"; };
+		D23B50D61E1F8D7B00A0470E /* lua_cocos2dx_gamecore.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = lua_cocos2dx_gamecore.hpp; sourceTree = "<group>"; };
+		D23B513B1E1F8D9800A0470E /* CCGameDevice.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = CCGameDevice.h; sourceTree = "<group>"; };
+		D23B514A1E1F8D9800A0470E /* CCGameDevice-ios.mm */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.objcpp; path = "CCGameDevice-ios.mm"; sourceTree = "<group>"; };
+		D23B514E1E1F8D9800A0470E /* Reachability.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Reachability.h; sourceTree = "<group>"; };
+		D23B514F1E1F8D9800A0470E /* Reachability.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = Reachability.m; sourceTree = "<group>"; };
+		D23B51611E1F8D9800A0470E /* CCGameDevice-mac.mm */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.objcpp; path = "CCGameDevice-mac.mm"; sourceTree = "<group>"; };
+		D271E9522005B94B00C54A6B /* UtilIDFA.mm */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.objcpp; path = UtilIDFA.mm; sourceTree = "<group>"; };
+		D271E9542005B95300C54A6B /* UtilIDFA.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = UtilIDFA.h; sourceTree = "<group>"; };
+		D285266B1E66E20C004BD79C /* libcrypto.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = libcrypto.a; path = ../../thirdparty/curl/prebuilt/mac/libcrypto.a; sourceTree = "<group>"; };
+		D285266C1E66E20C004BD79C /* libcurl.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = libcurl.a; path = ../../thirdparty/curl/prebuilt/mac/libcurl.a; sourceTree = "<group>"; };
+		D285266D1E66E20C004BD79C /* libssl.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = libssl.a; path = ../../thirdparty/curl/prebuilt/mac/libssl.a; sourceTree = "<group>"; };
+		D28E6EBC1FB1E3460088DE3E /* SdkBase.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SdkBase.h; sourceTree = "<group>"; };
+		D28E6EBD1FB1E3460088DE3E /* SdkBase.mm */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.objcpp; path = SdkBase.mm; sourceTree = "<group>"; };
+		D28E6EC11FB1EA7E0088DE3E /* AppGame.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = AppGame.h; sourceTree = "<group>"; };
+		D28E6EC21FB1EA7E0088DE3E /* AppGame.mm */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.objcpp; path = AppGame.mm; sourceTree = "<group>"; };
+		D2A298331F448AB800564FFE /* CCGameDownload.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = CCGameDownload.cpp; path = ../../game_core/ccapi/CCGameDownload.cpp; sourceTree = "<group>"; };
+		D2A298341F448AB800564FFE /* CCGameDownload.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = CCGameDownload.h; path = ../../game_core/ccapi/CCGameDownload.h; sourceTree = "<group>"; };
+		D2B8C9C71E5ED529004DA6E3 /* ResourcesDecode.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = ResourcesDecode.h; path = ../../game_core/ccapi/ResourcesDecode.h; sourceTree = "<group>"; };
+		D2B8C9CC1E5ED571004DA6E3 /* ResourcesDecode.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = ResourcesDecode.cpp; path = ../../game_core/ccapi/ResourcesDecode.cpp; sourceTree = "<group>"; };
+		D2C9FF621EF7B0FD003F925E /* md5.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = md5.cpp; path = ../../game_core/ccapi/md5.cpp; sourceTree = "<group>"; };
+		D2C9FF631EF7B0FD003F925E /* md5.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = md5.h; path = ../../game_core/ccapi/md5.h; sourceTree = "<group>"; };
+		D2F994731EFA7B4800CAEC19 /* game_core.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = game_core.h; path = ../../game_core.h; sourceTree = "<group>"; };
+		D72850C81E2332C9007AACC3 /* SkeletonCache.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = SkeletonCache.cpp; path = ../../game_core/ccapi/SkeletonCache.cpp; sourceTree = "<group>"; };
+		D72850C91E2332C9007AACC3 /* SkeletonCache.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = SkeletonCache.h; path = ../../game_core/ccapi/SkeletonCache.h; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D2211F011E1E4EA300C9CA4F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D293B6021F3089980066B5DC /* iflyMSC.framework in Frameworks */,
+				D23B4F531E1E935100A0470E /* Foundation.framework in Frameworks */,
+				D22120D91E1E756D00C9CA4F /* libcrypto.a in Frameworks */,
+				D22120DA1E1E756D00C9CA4F /* libcurl.a in Frameworks */,
+				D22120DB1E1E756D00C9CA4F /* libssl.a in Frameworks */,
+				D22120D51E1E752000C9CA4F /* libevent.a in Frameworks */,
+				D2211F771E1E5EF100C9CA4F /* Bugly.framework in Frameworks */,
+				D2211F881E1E685100C9CA4F /* libBuglyAgent.a in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D2211F111E1E50C700C9CA4F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D285266E1E66E20C004BD79C /* libcrypto.a in Frameworks */,
+				D285266F1E66E20C004BD79C /* libcurl.a in Frameworks */,
+				D28526701E66E20C004BD79C /* libssl.a in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D2211EFB1E1E4EA300C9CA4F = {
+			isa = PBXGroup;
+			children = (
+				D21F67DB1FB341B7005462D1 /* sy_func_all_t.h */,
+				D2F994731EFA7B4800CAEC19 /* game_core.h */,
+				D23B50DA1E1F8D9800A0470E /* platform */,
+				D23B50CE1E1F8D7B00A0470E /* lua-bindings */,
+				D23B50681E1F8C5F00A0470E /* net */,
+				D23B50621E1F8B9F00A0470E /* mac */,
+				D23B4F971E1E9CD800A0470E /* baseapi */,
+				D22120641E1E723F00C9CA4F /* thirdparty */,
+				D2211F651E1E589E00C9CA4F /* ccapi */,
+				D2211F051E1E4EA300C9CA4F /* Products */,
+				D2211F751E1E5EF100C9CA4F /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		D2211F051E1E4EA300C9CA4F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D2211F041E1E4EA300C9CA4F /* libgame_core iOS.a */,
+				D2211F141E1E50C700C9CA4F /* libgame_core Mac.a */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D2211F651E1E589E00C9CA4F /* ccapi */ = {
+			isa = PBXGroup;
+			children = (
+				D2A298331F448AB800564FFE /* CCGameDownload.cpp */,
+				D2A298341F448AB800564FFE /* CCGameDownload.h */,
+				D2C9FF621EF7B0FD003F925E /* md5.cpp */,
+				D2C9FF631EF7B0FD003F925E /* md5.h */,
+				D2B8C9CC1E5ED571004DA6E3 /* ResourcesDecode.cpp */,
+				D2B8C9C71E5ED529004DA6E3 /* ResourcesDecode.h */,
+				D72850C81E2332C9007AACC3 /* SkeletonCache.cpp */,
+				D72850C91E2332C9007AACC3 /* SkeletonCache.h */,
+				D22120551E1E718800C9CA4F /* FmodexManager.cpp */,
+				D22120561E1E718800C9CA4F /* FmodexManager.h */,
+				D22120571E1E718800C9CA4F /* LuaHelper.cpp */,
+				D22120581E1E718800C9CA4F /* LuaHelper.h */,
+				D2211F8B1E1E6AA000C9CA4F /* CCLuaEngineExt.cpp */,
+				D2211F8C1E1E6AA000C9CA4F /* CCLuaEngineExt.h */,
+				D2211F5F1E1E589E00C9CA4F /* CCGameEnv.cpp */,
+				D2211F601E1E589E00C9CA4F /* CCGameEnv.h */,
+				D2211F611E1E589E00C9CA4F /* CCGameLib.cpp */,
+				D2211F621E1E589E00C9CA4F /* CCGameLib.h */,
+				D2211F631E1E589E00C9CA4F /* CCGameMain.cpp */,
+				D2211F641E1E589E00C9CA4F /* CCGameMain.h */,
+			);
+			name = ccapi;
+			path = "../../../runtime-src/proj.ios_mac";
+			sourceTree = "<group>";
+		};
+		D2211F751E1E5EF100C9CA4F /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				D285266B1E66E20C004BD79C /* libcrypto.a */,
+				D285266C1E66E20C004BD79C /* libcurl.a */,
+				D285266D1E66E20C004BD79C /* libssl.a */,
+				D23B4F541E1E938300A0470E /* iflyMSC.framework */,
+				D23B4F521E1E935100A0470E /* Foundation.framework */,
+				D22120DC1E1E759100C9CA4F /* libfmodexL_iphoneos.a */,
+				D22120DD1E1E759100C9CA4F /* libfmodexL_iphonesimulator.a */,
+				D22120D61E1E756D00C9CA4F /* libcrypto.a */,
+				D22120D71E1E756D00C9CA4F /* libcurl.a */,
+				D22120D81E1E756D00C9CA4F /* libssl.a */,
+				D22120D41E1E752000C9CA4F /* libevent.a */,
+				D2211F761E1E5EF100C9CA4F /* Bugly.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		D2211F7D1E1E668400C9CA4F /* bugly */ = {
+			isa = PBXGroup;
+			children = (
+				D2211F871E1E685100C9CA4F /* libBuglyAgent.a */,
+				D2211F791E1E668400C9CA4F /* BuglyLuaAgent.cpp */,
+				D2211F7A1E1E668400C9CA4F /* BuglyLuaAgent.h */,
+				D2211F7B1E1E668400C9CA4F /* CrashReport.h */,
+				D2211F7C1E1E668400C9CA4F /* CrashReport.mm */,
+			);
+			name = bugly;
+			path = "../../../runtime-src/proj.ios_mac";
+			sourceTree = "<group>";
+		};
+		D22120641E1E723F00C9CA4F /* thirdparty */ = {
+			isa = PBXGroup;
+			children = (
+				D23B50821E1F8D5D00A0470E /* Common */,
+				D23B506E1E1F8D5300A0470E /* Libnetwork */,
+				D2211F7D1E1E668400C9CA4F /* bugly */,
+				D22120741E1E725B00C9CA4F /* libevent */,
+			);
+			name = thirdparty;
+			sourceTree = "<group>";
+		};
+		D22120741E1E725B00C9CA4F /* libevent */ = {
+			isa = PBXGroup;
+			children = (
+				D22120651E1E725B00C9CA4F /* bufferevent_ratelim.c */,
+				D22120661E1E725B00C9CA4F /* evmap.c */,
+				D22120671E1E725B00C9CA4F /* bufferevent_sock.c */,
+				D22120681E1E725B00C9CA4F /* bufferevent.c */,
+				D22120691E1E725B00C9CA4F /* event.c */,
+				D221206A1E1E725B00C9CA4F /* buffer.c */,
+				D221206B1E1E725B00C9CA4F /* evthread_pthread.c */,
+				D221206C1E1E725B00C9CA4F /* signal.c */,
+				D221206D1E1E725B00C9CA4F /* poll.c */,
+				D221206E1E1E725B00C9CA4F /* evthread.c */,
+				D221206F1E1E725B00C9CA4F /* evutil_rand.c */,
+				D22120701E1E725B00C9CA4F /* evutil.c */,
+				D22120711E1E725B00C9CA4F /* kqueue.c */,
+				D22120721E1E725B00C9CA4F /* log.c */,
+				D22120731E1E725B00C9CA4F /* select.c */,
+			);
+			name = libevent;
+			path = ../../thirdparty;
+			sourceTree = "<group>";
+		};
+		D23B4F971E1E9CD800A0470E /* baseapi */ = {
+			isa = PBXGroup;
+			children = (
+				D271E9522005B94B00C54A6B /* UtilIDFA.mm */,
+				D271E9542005B95300C54A6B /* UtilIDFA.h */,
+				D23B4F981E1E9CD800A0470E /* ApiForCocos2dx.h */,
+				D23B4F991E1E9CD800A0470E /* ApiForCocos2dx.mm */,
+				D23B4F9A1E1E9CD800A0470E /* AudioRecoder.h */,
+				D23B4F9B1E1E9CD800A0470E /* AudioRecoder.mm */,
+				D23B4F9C1E1E9CD800A0470E /* ISRDataHelper.h */,
+				D23B4F9D1E1E9CD800A0470E /* ISRDataHelper.m */,
+				D23B4F9E1E1E9CD800A0470E /* Speech.h */,
+				D23B4F9F1E1E9CD800A0470E /* Speech.mm */,
+				D23B4FA01E1E9CD800A0470E /* Webcam.h */,
+				D23B4FA11E1E9CD800A0470E /* Webcam.mm */,
+			);
+			path = baseapi;
+			sourceTree = "<group>";
+		};
+		D23B50621E1F8B9F00A0470E /* mac */ = {
+			isa = PBXGroup;
+			children = (
+				D23B50631E1F8B9F00A0470E /* FmodexManager.cpp */,
+				D23B50641E1F8B9F00A0470E /* FmodexManager.h */,
+			);
+			name = mac;
+			path = ../../mac;
+			sourceTree = "<group>";
+		};
+		D23B50681E1F8C5F00A0470E /* net */ = {
+			isa = PBXGroup;
+			children = (
+				D23B50691E1F8C5F00A0470E /* SmartSocket.cpp */,
+				D23B506A1E1F8C5F00A0470E /* SmartSocket.h */,
+			);
+			name = net;
+			path = ../../net;
+			sourceTree = "<group>";
+		};
+		D23B506E1E1F8D5300A0470E /* Libnetwork */ = {
+			isa = PBXGroup;
+			children = (
+				D23B506F1E1F8D5300A0470E /* GameTcpClient.cpp */,
+				D23B50701E1F8D5300A0470E /* GameTcpClient.h */,
+				D23B50711E1F8D5300A0470E /* TcpClientBase.cpp */,
+				D23B50721E1F8D5300A0470E /* TcpClientBase.h */,
+				D23B50731E1F8D5400A0470E /* TcpMessage.cpp */,
+				D23B50741E1F8D5400A0470E /* TcpMessage.h */,
+				D23B50751E1F8D5400A0470E /* TcpPrerequires.h */,
+				D23B50761E1F8D5400A0470E /* TcpTask.h */,
+			);
+			name = Libnetwork;
+			path = ../../thirdparty/Libnetwork;
+			sourceTree = "<group>";
+		};
+		D23B50821E1F8D5D00A0470E /* Common */ = {
+			isa = PBXGroup;
+			children = (
+				D23B50831E1F8D5D00A0470E /* memory */,
+				D23B508F1E1F8D5D00A0470E /* platform */,
+				D23B50A31E1F8D5E00A0470E /* raobjlist.h */,
+			);
+			name = Common;
+			path = ../../thirdparty/Common;
+			sourceTree = "<group>";
+		};
+		D23B50831E1F8D5D00A0470E /* memory */ = {
+			isa = PBXGroup;
+			children = (
+				D23B50841E1F8D5D00A0470E /* clmempool.cpp */,
+				D23B50851E1F8D5D00A0470E /* clmempool.h */,
+				D23B50861E1F8D5D00A0470E /* memdef.h */,
+				D23B50871E1F8D5D00A0470E /* memmonitor.cpp */,
+				D23B50881E1F8D5D00A0470E /* memmonitor.h */,
+				D23B50891E1F8D5D00A0470E /* mempool.cpp */,
+				D23B508A1E1F8D5D00A0470E /* mempool.h */,
+				D23B508B1E1F8D5D00A0470E /* mempoolex.cpp */,
+				D23B508C1E1F8D5D00A0470E /* mempoolex.h */,
+				D23B508D1E1F8D5D00A0470E /* msgmem.cpp */,
+				D23B508E1E1F8D5D00A0470E /* msgmem.h */,
+			);
+			path = memory;
+			sourceTree = "<group>";
+		};
+		D23B508F1E1F8D5D00A0470E /* platform */ = {
+			isa = PBXGroup;
+			children = (
+				D23B50901E1F8D5D00A0470E /* semaphore.h */,
+				D23B50911E1F8D5D00A0470E /* socket */,
+				D23B50961E1F8D5D00A0470E /* system.cpp */,
+				D23B50971E1F8D5D00A0470E /* system.h */,
+				D23B50981E1F8D5D00A0470E /* systemex.cpp */,
+				D23B50991E1F8D5D00A0470E /* thread */,
+			);
+			path = platform;
+			sourceTree = "<group>";
+		};
+		D23B50911E1F8D5D00A0470E /* socket */ = {
+			isa = PBXGroup;
+			children = (
+				D23B50921E1F8D5D00A0470E /* pisocket.cpp */,
+				D23B50931E1F8D5D00A0470E /* pisocket.h */,
+				D23B50941E1F8D5D00A0470E /* pisocketex.cpp */,
+				D23B50951E1F8D5D00A0470E /* pisocketex.h */,
+			);
+			path = socket;
+			sourceTree = "<group>";
+		};
+		D23B50991E1F8D5D00A0470E /* thread */ = {
+			isa = PBXGroup;
+			children = (
+				D23B509A1E1F8D5D00A0470E /* event.cpp */,
+				D23B509B1E1F8D5D00A0470E /* event.h */,
+				D23B509C1E1F8D5D00A0470E /* mutex.cpp */,
+				D23B509D1E1F8D5D00A0470E /* mutex.h */,
+				D23B509E1E1F8D5D00A0470E /* semaphore.cpp */,
+				D23B509F1E1F8D5D00A0470E /* semaphore.h */,
+				D23B50A01E1F8D5E00A0470E /* thread.cpp */,
+				D23B50A11E1F8D5E00A0470E /* thread.h */,
+				D23B50A21E1F8D5E00A0470E /* threadqueue.h */,
+			);
+			path = thread;
+			sourceTree = "<group>";
+		};
+		D23B50CE1E1F8D7B00A0470E /* lua-bindings */ = {
+			isa = PBXGroup;
+			children = (
+				D23B50CF1E1F8D7B00A0470E /* api */,
+				D23B50D51E1F8D7B00A0470E /* lua_cocos2dx_gamecore.cpp */,
+				D23B50D61E1F8D7B00A0470E /* lua_cocos2dx_gamecore.hpp */,
+			);
+			name = "lua-bindings";
+			path = "../../lua-bindings";
+			sourceTree = "<group>";
+		};
+		D23B50CF1E1F8D7B00A0470E /* api */ = {
+			isa = PBXGroup;
+			children = (
+				D23B50D01E1F8D7B00A0470E /* CCGameLib.lua */,
+				D23B50D11E1F8D7B00A0470E /* FmodexManager.lua */,
+				D23B50D21E1F8D7B00A0470E /* GameDevice.lua */,
+				D23B50D31E1F8D7B00A0470E /* lua_cocos2dx_gamecore_api.lua */,
+				D23B50D41E1F8D7B00A0470E /* SmartSocket.lua */,
+			);
+			path = api;
+			sourceTree = "<group>";
+		};
+		D23B50DA1E1F8D9800A0470E /* platform */ = {
+			isa = PBXGroup;
+			children = (
+				D23B513B1E1F8D9800A0470E /* CCGameDevice.h */,
+				D23B513C1E1F8D9800A0470E /* ios */,
+				D23B51601E1F8D9800A0470E /* mac */,
+			);
+			name = platform;
+			path = ..;
+			sourceTree = "<group>";
+		};
+		D23B513C1E1F8D9800A0470E /* ios */ = {
+			isa = PBXGroup;
+			children = (
+				D28E6EC11FB1EA7E0088DE3E /* AppGame.h */,
+				D28E6EC21FB1EA7E0088DE3E /* AppGame.mm */,
+				D28E6EBC1FB1E3460088DE3E /* SdkBase.h */,
+				D28E6EBD1FB1E3460088DE3E /* SdkBase.mm */,
+				D23B514A1E1F8D9800A0470E /* CCGameDevice-ios.mm */,
+				D23B514E1E1F8D9800A0470E /* Reachability.h */,
+				D23B514F1E1F8D9800A0470E /* Reachability.m */,
+			);
+			path = ios;
+			sourceTree = "<group>";
+		};
+		D23B51601E1F8D9800A0470E /* mac */ = {
+			isa = PBXGroup;
+			children = (
+				D23B51611E1F8D9800A0470E /* CCGameDevice-mac.mm */,
+			);
+			path = mac;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		D2211F121E1E50C700C9CA4F /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D2C9FF661EF7B0FD003F925E /* md5.h in Headers */,
+				D23B50AD1E1F8D5E00A0470E /* mempool.h in Headers */,
+				D23B50B01E1F8D5E00A0470E /* mempoolex.h in Headers */,
+				D2211F6B1E1E589E00C9CA4F /* CCGameLib.h in Headers */,
+				D23B50BA1E1F8D5E00A0470E /* pisocketex.h in Headers */,
+				D23B50CC1E1F8D5E00A0470E /* threadqueue.h in Headers */,
+				D23B50811E1F8D5400A0470E /* TcpTask.h in Headers */,
+				D2B8C9C91E5ED529004DA6E3 /* ResourcesDecode.h in Headers */,
+				D2211F8F1E1E6AA000C9CA4F /* CCLuaEngineExt.h in Headers */,
+				D2A298371F448AB800564FFE /* CCGameDownload.h in Headers */,
+				D2211F6E1E1E589E00C9CA4F /* CCGameMain.h in Headers */,
+				D221205E1E1E718800C9CA4F /* LuaHelper.h in Headers */,
+				D23B506D1E1F8C5F00A0470E /* SmartSocket.h in Headers */,
+				D23B50C21E1F8D5E00A0470E /* event.h in Headers */,
+				D23B50B31E1F8D5E00A0470E /* msgmem.h in Headers */,
+				D23B50791E1F8D5400A0470E /* GameTcpClient.h in Headers */,
+				D23B50C51E1F8D5E00A0470E /* mutex.h in Headers */,
+				D23B507F1E1F8D5400A0470E /* TcpMessage.h in Headers */,
+				D2F994741EFA7B4800CAEC19 /* game_core.h in Headers */,
+				D72850CC1E2332C9007AACC3 /* SkeletonCache.h in Headers */,
+				D2211F681E1E589E00C9CA4F /* CCGameEnv.h in Headers */,
+				D23B50AA1E1F8D5E00A0470E /* memmonitor.h in Headers */,
+				D23B50A61E1F8D5E00A0470E /* clmempool.h in Headers */,
+				D23B50B71E1F8D5E00A0470E /* pisocket.h in Headers */,
+				D23B50CD1E1F8D5E00A0470E /* raobjlist.h in Headers */,
+				D23B50B41E1F8D5E00A0470E /* semaphore.h in Headers */,
+				D23B507C1E1F8D5400A0470E /* TcpClientBase.h in Headers */,
+				D23B50D91E1F8D7B00A0470E /* lua_cocos2dx_gamecore.hpp in Headers */,
+				D23B50BD1E1F8D5E00A0470E /* system.h in Headers */,
+				D23B50CB1E1F8D5E00A0470E /* thread.h in Headers */,
+				D23B50A71E1F8D5E00A0470E /* memdef.h in Headers */,
+				D23B50801E1F8D5400A0470E /* TcpPrerequires.h in Headers */,
+				D23B50671E1F8B9F00A0470E /* FmodexManager.h in Headers */,
+				D23B518A1E1F8D9800A0470E /* CCGameDevice.h in Headers */,
+				D23B50C81E1F8D5E00A0470E /* semaphore.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		D2211F031E1E4EA300C9CA4F /* game_core iOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D2211F0D1E1E4EA300C9CA4F /* Build configuration list for PBXNativeTarget "game_core iOS" */;
+			buildPhases = (
+				D2211F001E1E4EA300C9CA4F /* Sources */,
+				D2211F011E1E4EA300C9CA4F /* Frameworks */,
+				D2211F021E1E4EA300C9CA4F /* CopyFiles */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "game_core iOS";
+			productName = game_core;
+			productReference = D2211F041E1E4EA300C9CA4F /* libgame_core iOS.a */;
+			productType = "com.apple.product-type.library.static";
+		};
+		D2211F131E1E50C700C9CA4F /* game_core Mac */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D2211F1A1E1E50C700C9CA4F /* Build configuration list for PBXNativeTarget "game_core Mac" */;
+			buildPhases = (
+				D2211F101E1E50C700C9CA4F /* Sources */,
+				D2211F111E1E50C700C9CA4F /* Frameworks */,
+				D2211F121E1E50C700C9CA4F /* Headers */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "game_core Mac";
+			productName = "game_core Mac";
+			productReference = D2211F141E1E50C700C9CA4F /* libgame_core Mac.a */;
+			productType = "com.apple.product-type.library.static";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D2211EFC1E1E4EA300C9CA4F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 0820;
+				ORGANIZATIONNAME = gamecore;
+				TargetAttributes = {
+					D2211F031E1E4EA300C9CA4F = {
+						CreatedOnToolsVersion = 8.2.1;
+						ProvisioningStyle = Automatic;
+					};
+					D2211F131E1E50C700C9CA4F = {
+						CreatedOnToolsVersion = 8.2.1;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = D2211EFF1E1E4EA300C9CA4F /* Build configuration list for PBXProject "game_core" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = English;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+			);
+			mainGroup = D2211EFB1E1E4EA300C9CA4F;
+			productRefGroup = D2211F051E1E4EA300C9CA4F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D2211F031E1E4EA300C9CA4F /* game_core iOS */,
+				D2211F131E1E50C700C9CA4F /* game_core Mac */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D2211F001E1E4EA300C9CA4F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D23B51A01E1F8D9800A0470E /* Reachability.m in Sources */,
+				D23B4FA21E1E9CD800A0470E /* ApiForCocos2dx.mm in Sources */,
+				D72850CA1E2332C9007AACC3 /* SkeletonCache.cpp in Sources */,
+				D23B50771E1F8D5400A0470E /* GameTcpClient.cpp in Sources */,
+				D2211F7F1E1E668400C9CA4F /* CrashReport.mm in Sources */,
+				D23B4FA41E1E9CD800A0470E /* ISRDataHelper.m in Sources */,
+				D23B507D1E1F8D5400A0470E /* TcpMessage.cpp in Sources */,
+				D221205C1E1E718800C9CA4F /* LuaHelper.cpp in Sources */,
+				D23B50B11E1F8D5E00A0470E /* msgmem.cpp in Sources */,
+				D23B50B81E1F8D5E00A0470E /* pisocketex.cpp in Sources */,
+				D23B506B1E1F8C5F00A0470E /* SmartSocket.cpp in Sources */,
+				D2A298351F448AB800564FFE /* CCGameDownload.cpp in Sources */,
+				D2211F661E1E589E00C9CA4F /* CCGameEnv.cpp in Sources */,
+				D23B4FA51E1E9CD800A0470E /* Speech.mm in Sources */,
+				D23B50D71E1F8D7B00A0470E /* lua_cocos2dx_gamecore.cpp in Sources */,
+				D28E6EC31FB1EA7E0088DE3E /* AppGame.mm in Sources */,
+				D2211F691E1E589E00C9CA4F /* CCGameLib.cpp in Sources */,
+				D23B50A81E1F8D5E00A0470E /* memmonitor.cpp in Sources */,
+				D23B50BB1E1F8D5E00A0470E /* system.cpp in Sources */,
+				D23B50C01E1F8D5E00A0470E /* event.cpp in Sources */,
+				D23B4FA61E1E9CD800A0470E /* Webcam.mm in Sources */,
+				D23B50C31E1F8D5E00A0470E /* mutex.cpp in Sources */,
+				D2211F7E1E1E668400C9CA4F /* BuglyLuaAgent.cpp in Sources */,
+				D2211F8D1E1E6AA000C9CA4F /* CCLuaEngineExt.cpp in Sources */,
+				D23B50AB1E1F8D5E00A0470E /* mempool.cpp in Sources */,
+				D2B8C9CD1E5ED571004DA6E3 /* ResourcesDecode.cpp in Sources */,
+				D23B50C61E1F8D5E00A0470E /* semaphore.cpp in Sources */,
+				D23B50C91E1F8D5E00A0470E /* thread.cpp in Sources */,
+				D23B519D1E1F8D9800A0470E /* CCGameDevice-ios.mm in Sources */,
+				D28E6EBE1FB1E3460088DE3E /* SdkBase.mm in Sources */,
+				D23B4FA31E1E9CD800A0470E /* AudioRecoder.mm in Sources */,
+				D22120591E1E718800C9CA4F /* FmodexManager.cpp in Sources */,
+				D2211F6C1E1E589E00C9CA4F /* CCGameMain.cpp in Sources */,
+				D23B50AE1E1F8D5E00A0470E /* mempoolex.cpp in Sources */,
+				D23B507A1E1F8D5400A0470E /* TcpClientBase.cpp in Sources */,
+				D23B50B51E1F8D5E00A0470E /* pisocket.cpp in Sources */,
+				D2C9FF641EF7B0FD003F925E /* md5.cpp in Sources */,
+				D271E9532005B94B00C54A6B /* UtilIDFA.mm in Sources */,
+				D23B50BE1E1F8D5E00A0470E /* systemex.cpp in Sources */,
+				D23B50A41E1F8D5E00A0470E /* clmempool.cpp in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D2211F101E1E50C700C9CA4F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D2C9FF651EF7B0FD003F925E /* md5.cpp in Sources */,
+				D23B50C71E1F8D5E00A0470E /* semaphore.cpp in Sources */,
+				D23B50661E1F8B9F00A0470E /* FmodexManager.cpp in Sources */,
+				D23B50B21E1F8D5E00A0470E /* msgmem.cpp in Sources */,
+				D22120821E1E725B00C9CA4F /* log.c in Sources */,
+				D23B50C41E1F8D5E00A0470E /* mutex.cpp in Sources */,
+				D23B50BF1E1F8D5E00A0470E /* systemex.cpp in Sources */,
+				D22120761E1E725B00C9CA4F /* evmap.c in Sources */,
+				D23B507B1E1F8D5400A0470E /* TcpClientBase.cpp in Sources */,
+				D221207E1E1E725B00C9CA4F /* evthread.c in Sources */,
+				D22120811E1E725B00C9CA4F /* kqueue.c in Sources */,
+				D22120781E1E725B00C9CA4F /* bufferevent.c in Sources */,
+				D221207D1E1E725B00C9CA4F /* poll.c in Sources */,
+				D221205D1E1E718800C9CA4F /* LuaHelper.cpp in Sources */,
+				D23B507E1E1F8D5400A0470E /* TcpMessage.cpp in Sources */,
+				D2211F671E1E589E00C9CA4F /* CCGameEnv.cpp in Sources */,
+				D23B506C1E1F8C5F00A0470E /* SmartSocket.cpp in Sources */,
+				D23B50B91E1F8D5E00A0470E /* pisocketex.cpp in Sources */,
+				D23B50D81E1F8D7B00A0470E /* lua_cocos2dx_gamecore.cpp in Sources */,
+				D2A298361F448AB800564FFE /* CCGameDownload.cpp in Sources */,
+				D23B51A31E1F8D9800A0470E /* CCGameDevice-mac.mm in Sources */,
+				D22120831E1E725B00C9CA4F /* select.c in Sources */,
+				D23B50CA1E1F8D5E00A0470E /* thread.cpp in Sources */,
+				D2B8C9CE1E5ED571004DA6E3 /* ResourcesDecode.cpp in Sources */,
+				D23B50781E1F8D5400A0470E /* GameTcpClient.cpp in Sources */,
+				D23B50AC1E1F8D5E00A0470E /* mempool.cpp in Sources */,
+				D22120751E1E725B00C9CA4F /* bufferevent_ratelim.c in Sources */,
+				D221207C1E1E725B00C9CA4F /* signal.c in Sources */,
+				D221207F1E1E725B00C9CA4F /* evutil_rand.c in Sources */,
+				D221207A1E1E725B00C9CA4F /* buffer.c in Sources */,
+				D22120791E1E725B00C9CA4F /* event.c in Sources */,
+				D23B50A91E1F8D5E00A0470E /* memmonitor.cpp in Sources */,
+				D72850CB1E2332C9007AACC3 /* SkeletonCache.cpp in Sources */,
+				D22120801E1E725B00C9CA4F /* evutil.c in Sources */,
+				D2211F6A1E1E589E00C9CA4F /* CCGameLib.cpp in Sources */,
+				D2211F8E1E1E6AA000C9CA4F /* CCLuaEngineExt.cpp in Sources */,
+				D23B50AF1E1F8D5E00A0470E /* mempoolex.cpp in Sources */,
+				D221207B1E1E725B00C9CA4F /* evthread_pthread.c in Sources */,
+				D2211F6D1E1E589E00C9CA4F /* CCGameMain.cpp in Sources */,
+				D23B50BC1E1F8D5E00A0470E /* system.cpp in Sources */,
+				D23B50A51E1F8D5E00A0470E /* clmempool.cpp in Sources */,
+				D23B50B61E1F8D5E00A0470E /* pisocket.cpp in Sources */,
+				D23B50C11E1F8D5E00A0470E /* event.cpp in Sources */,
+				D22120771E1E725B00C9CA4F /* bufferevent_sock.c in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		D2211F0B1E1E4EA300C9CA4F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 10.2;
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+			};
+			name = Debug;
+		};
+		D2211F0C1E1E4EA300C9CA4F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 10.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		D2211F0E1E1E4EA300C9CA4F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "c++0x";
+				CLANG_ENABLE_MODULES = NO;
+				CLANG_ENABLE_OBJC_ARC = NO;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = NO;
+				CLANG_WARN_EMPTY_BODY = NO;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = NO;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = NO;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				ENABLE_NS_ASSERTIONS = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = NO;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/../../thirdparty/bugly/ios",
+					"$(PROJECT_DIR)/../../thirdparty/frameworks",
+				);
+				GCC_C_LANGUAGE_STANDARD = c99;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = "../../../cocos2d-x/cocos/platform/ios/cocos2d-prefix.pch";
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+					CC_TARGET_OS_IPHONE,
+				);
+				GCC_WARN_HIDDEN_VIRTUAL_FUNCTIONS = YES;
+				GCC_WARN_NON_VIRTUAL_DESTRUCTOR = YES;
+				GCC_WARN_SHADOW = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 8.1;
+				LIBRARY_SEARCH_PATHS = (
+					"\"$(SRCROOT)/../../thirdparty/bugly/ios\"",
+					"\"$(SRCROOT)/../../thirdparty/libevent/prebuilt/ios\"",
+					"\"$(SRCROOT)/../../thirdparty/fmodex/prebuilt/ios\"",
+					"\"$(SRCROOT)/../../thirdparty/curl/prebuilt/ios\"",
+				);
+				OTHER_LDFLAGS = "-ObjC";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				USER_HEADER_SEARCH_PATHS = "$(SRCROOT)/../.. $(SRCROOT)/../../../cocos2d-x $(SRCROOT)/../../../cocos2d-x/cocos $(SRCROOT)/../../../cocos2d-x/cocos/platform/ios $(SRCROOT)/../../../cocos2d-x/cocos/scripting/lua-bindings/manual $(SRCROOT)/../../../cocos2d-x/external $(SRCROOT)/../../../cocos2d-x/external/glfw3/include/mac $(SRCROOT)/../../../cocos2d-x/external/lua/lua $(SRCROOT)/../../../cocos2d-x/external/lua/tolua $(SRCROOT)/../../../runtime-src/proj.ios_mac/ios $(SRCROOT)/../../thirdparty $(SRCROOT)/../../thirdparty/bugly/ios $(SRCROOT)/../../thirdparty/lamemp3/include $(SRCROOT)/../../thirdparty/fmodex/include $(SRCROOT)/../../thirdparty/curl/include/ios $(SRCROOT)/../../thirdparty/libevent/include/ios $(SRCROOT)/../../ccapi $(SRCROOT)/../../platform $(SRCROOT)/../../net $(SRCROOT)/../../../cocos2d-x/cocos/editor-support $(SRCROOT)/../../platform/ios/shell/others";
+				VALID_ARCHS = "arm64 armv7";
+			};
+			name = Debug;
+		};
+		D2211F0F1E1E4EA300C9CA4F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "c++0x";
+				CLANG_ENABLE_MODULES = NO;
+				CLANG_ENABLE_OBJC_ARC = NO;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = NO;
+				CLANG_WARN_EMPTY_BODY = NO;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = NO;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = NO;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				COPY_PHASE_STRIP = YES;
+				ENABLE_NS_ASSERTIONS = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = NO;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/../../thirdparty/bugly/ios",
+					"$(PROJECT_DIR)/../../thirdparty/frameworks",
+				);
+				GCC_C_LANGUAGE_STANDARD = c99;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = NO;
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = "../../../cocos2d-x/cocos/platform/ios/cocos2d-prefix.pch";
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					CC_TARGET_OS_IPHONE,
+				);
+				GCC_WARN_HIDDEN_VIRTUAL_FUNCTIONS = YES;
+				GCC_WARN_NON_VIRTUAL_DESTRUCTOR = YES;
+				GCC_WARN_SHADOW = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 8.1;
+				LIBRARY_SEARCH_PATHS = (
+					"\"$(SRCROOT)/../../thirdparty/bugly/ios\"",
+					"\"$(SRCROOT)/../../thirdparty/libevent/prebuilt/ios\"",
+					"\"$(SRCROOT)/../../thirdparty/fmodex/prebuilt/ios\"",
+					"\"$(SRCROOT)/../../thirdparty/curl/prebuilt/ios\"",
+				);
+				OTHER_LDFLAGS = "-ObjC";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				USER_HEADER_SEARCH_PATHS = "$(SRCROOT)/../.. $(SRCROOT)/../../../cocos2d-x $(SRCROOT)/../../../cocos2d-x/cocos $(SRCROOT)/../../../cocos2d-x/cocos/platform/ios $(SRCROOT)/../../../cocos2d-x/cocos/scripting/lua-bindings/manual $(SRCROOT)/../../../cocos2d-x/external $(SRCROOT)/../../../cocos2d-x/external/glfw3/include/mac $(SRCROOT)/../../../cocos2d-x/external/lua/lua $(SRCROOT)/../../../cocos2d-x/external/lua/tolua $(SRCROOT)/../../../runtime-src/proj.ios_mac/ios $(SRCROOT)/../../thirdparty $(SRCROOT)/../../thirdparty/bugly/ios $(SRCROOT)/../../thirdparty/lamemp3/include $(SRCROOT)/../../thirdparty/fmodex/include $(SRCROOT)/../../thirdparty/curl/include/ios $(SRCROOT)/../../thirdparty/libevent/include/ios $(SRCROOT)/../../ccapi $(SRCROOT)/../../platform $(SRCROOT)/../../net $(SRCROOT)/../../../cocos2d-x/cocos/editor-support $(SRCROOT)/../../platform/ios/shell/others";
+				VALID_ARCHS = "arm64 armv7";
+			};
+			name = Release;
+		};
+		D2211F1B1E1E50C700C9CA4F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = YES;
+				CLANG_ENABLE_OBJC_ARC = NO;
+				CODE_SIGN_IDENTITY = "-";
+				EXECUTABLE_PREFIX = lib;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+					CC_TARGET_OS_MAC,
+					CC_KEYBOARD_SUPPORT,
+				);
+				LIBRARY_SEARCH_PATHS = "\"$(SRCROOT)/../../thirdparty/curl/prebuilt/ios\"";
+				MACOSX_DEPLOYMENT_TARGET = 10.12;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				USER_HEADER_SEARCH_PATHS = "$(inherited) $(_COCOS_HEADER_MAC_BEGIN) $(_COCOS_HEADER_MAC_END) $(SRCROOT)/../.. $(SRCROOT)/../../../cocos2d-x $(SRCROOT)/../../../cocos2d-x/cocos $(SRCROOT)/../../../cocos2d-x/cocos/scripting/lua-bindings/manual $(SRCROOT)/../../../cocos2d-x/external/glfw3/include/mac $(SRCROOT)/../../../cocos2d-x/external/lua/lua $(SRCROOT)/../../../cocos2d-x/external/lua/tolua $(SRCROOT)/../../../cocos2d-x/external $(SRCROOT)/../../ccapi $(SRCROOT)/../../net $(SRCROOT)/../../thirdparty $(SRCROOT)/../../platform $(SRCROOT)/../../thirdparty/libevent/include/ios $(SRCROOT)/../../thirdparty/libevent/prebuilt/mac $(SRCROOT)/../../../cocos2d-x/cocos/editor-support";
+			};
+			name = Debug;
+		};
+		D2211F1C1E1E50C700C9CA4F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = YES;
+				CLANG_ENABLE_OBJC_ARC = NO;
+				CODE_SIGN_IDENTITY = "-";
+				EXECUTABLE_PREFIX = lib;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					CC_TARGET_OS_MAC,
+					CC_KEYBOARD_SUPPORT,
+					_USRDLL,
+				);
+				LIBRARY_SEARCH_PATHS = "\"$(SRCROOT)/../../thirdparty/curl/prebuilt/ios\"";
+				MACOSX_DEPLOYMENT_TARGET = 10.12;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				USER_HEADER_SEARCH_PATHS = "$(inherited) $(_COCOS_HEADER_MAC_BEGIN) $(_COCOS_HEADER_MAC_END) $(SRCROOT)/../.. $(SRCROOT)/../../../cocos2d-x $(SRCROOT)/../../../cocos2d-x/cocos $(SRCROOT)/../../../cocos2d-x/cocos/scripting/lua-bindings/manual $(SRCROOT)/../../../cocos2d-x/external/glfw3/include/mac $(SRCROOT)/../../../cocos2d-x/external/lua/lua $(SRCROOT)/../../../cocos2d-x/external/lua/tolua $(SRCROOT)/../../../cocos2d-x/external $(SRCROOT)/../../ccapi $(SRCROOT)/../../net $(SRCROOT)/../../thirdparty $(SRCROOT)/../../platform $(SRCROOT)/../../thirdparty/libevent/include/ios $(SRCROOT)/../../thirdparty/libevent/prebuilt/mac $(SRCROOT)/../../../cocos2d-x/cocos/editor-support";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		D2211EFF1E1E4EA300C9CA4F /* Build configuration list for PBXProject "game_core" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D2211F0B1E1E4EA300C9CA4F /* Debug */,
+				D2211F0C1E1E4EA300C9CA4F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D2211F0D1E1E4EA300C9CA4F /* Build configuration list for PBXNativeTarget "game_core iOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D2211F0E1E1E4EA300C9CA4F /* Debug */,
+				D2211F0F1E1E4EA300C9CA4F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D2211F1A1E1E50C700C9CA4F /* Build configuration list for PBXNativeTarget "game_core Mac" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D2211F1B1E1E50C700C9CA4F /* Debug */,
+				D2211F1C1E1E50C700C9CA4F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D2211EFC1E1E4EA300C9CA4F /* Project object */;
+}

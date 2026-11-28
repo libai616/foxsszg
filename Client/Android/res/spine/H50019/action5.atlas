@@ -1,0 +1,62 @@
+
+action5.png
+size: 1006,430
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+J0020
+  rotate: true
+  xy: 627, 206
+  size: 224, 187
+  orig: 890, 890
+  offset: 310, 447
+  index: -1
+J0091
+  rotate: true
+  xy: 816, 223
+  size: 207, 190
+  orig: 890, 890
+  offset: 318, 447
+  index: -1
+J0092
+  rotate: false
+  xy: 212, 180
+  size: 221, 250
+  orig: 890, 890
+  offset: 303, 448
+  index: -1
+J0093
+  rotate: false
+  xy: 435, 186
+  size: 190, 244
+  orig: 890, 890
+  offset: 329, 467
+  index: -1
+J0094
+  rotate: true
+  xy: 0, 86
+  size: 344, 210
+  orig: 890, 890
+  offset: 339, 447
+  index: -1
+J0095
+  rotate: false
+  xy: 720, 0
+  size: 193, 204
+  orig: 890, 890
+  offset: 320, 445
+  index: -1
+J0096
+  rotate: false
+  xy: 498, 2
+  size: 220, 182
+  orig: 890, 890
+  offset: 306, 448
+  index: -1
+J0097
+  rotate: false
+  xy: 212, 13
+  size: 284, 165
+  orig: 890, 890
+  offset: 312, 466
+  index: -1

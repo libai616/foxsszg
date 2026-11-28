@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+      package="com.shiyue.game.dev"
+      android:versionCode="1"
+      android:versionName="1.0"
+      android:installLocation="auto">
+
+    <!-- Android 16 target: minSdk 21 keeps legacy devices, targetSdk 34 is the
+         sweet spot (Play requires 34+; 35/36 add edge-to-edge + predictive back
+         churn that a 2016 engine does not need). -->
+    <uses-sdk android:minSdkVersion="21" android:targetSdkVersion="34"/>
+
+    <uses-feature android:glEsVersion="0x00020000" android:required="true" />
+
+    <application android:label="@string/app_name"
+                 android:icon="@drawable/icon"
+                 android:allowBackup="false"
+                 android:hardwareAccelerated="true"
+                 android:requestLegacyExternalStorage="true"
+                 android:usesCleartextTraffic="true">
+
+        <!-- Tell Cocos2dxActivity the name of our .so -->
+        <meta-data android:name="android.app.lib_name"
+                  android:value="cocos2dlua" />
+
+        <activity android:name="com.game.sdk.GameSdkActivity"
+                  android:exported="true"
+                  android:screenOrientation="portrait"
+                  android:theme="@android:style/Theme.NoTitleBar.Fullscreen"
+                  android:configChanges="orientation|keyboardHidden|screenSize|screenLayout|uiMode">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name="com.game.core.WebcamActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:launchMode="singleTop" />
+
+    </application>
+
+    <supports-screens android:anyDensity="true"
+                      android:smallScreens="true"
+                      android:normalScreens="true"
+                      android:largeScreens="true"
+                      android:xlargeScreens="true"/>
+
+    <!-- ==== only the permissions actually needed on modern Android ==== -->
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <!-- runtime permissions (requested at first use) -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <!-- legacy storage: harmless & ignored on API 33+; kept for old devices -->
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+                     android:maxSdkVersion="28"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"
+                     android:maxSdkVersion="32"/>
+
+    <!-- Dropped on purpose (invalid / dangerous / removed by Google):
+         READ_LOGS, WRITE_SETTINGS, MOUNT_UNMOUNT_FILESYSTEMS, RESTART_PACKAGES,
+         BROADCfAST_STICKY (typo), CALL_PHONE, READ_SMS, SEND_SMS, RECEIVE_SMS,
+         BATTERY_STATS, GET_TASKS, READ_PHONE_STATE, RECEIVE_BOOT_COMPLETED,
+         SYSTEM_ALERT_WINDOW, ACCESS_FINE_LOCATION, ACCESS_COARSE_LOCATION,
+         BLUETOOTH, BLUETOOTH_ADMIN, RECEIVE_USER_PRESENT
+    -->
+</manifest>

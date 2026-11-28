@@ -1,0 +1,62 @@
+
+run.png
+size: 865,479
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+J0020
+  rotate: true
+  xy: 678, 255
+  size: 224, 187
+  orig: 890, 890
+  offset: 310, 447
+  index: -1
+J0021
+  rotate: false
+  xy: 261, 289
+  size: 224, 190
+  orig: 890, 890
+  offset: 319, 447
+  index: -1
+J0022
+  rotate: false
+  xy: 429, 4
+  size: 244, 188
+  orig: 890, 890
+  offset: 317, 448
+  index: -1
+J0023
+  rotate: true
+  xy: 261, 0
+  size: 287, 166
+  orig: 890, 890
+  offset: 306, 468
+  index: -1
+J0024
+  rotate: true
+  xy: 487, 194
+  size: 285, 189
+  orig: 890, 890
+  offset: 319, 447
+  index: -1
+J0025
+  rotate: false
+  xy: 0, 288
+  size: 259, 191
+  orig: 890, 890
+  offset: 330, 445
+  index: -1
+J0026
+  rotate: true
+  xy: 0, 38
+  size: 248, 184
+  orig: 890, 890
+  offset: 320, 448
+  index: -1
+J0027
+  rotate: true
+  xy: 678, 11
+  size: 242, 172
+  orig: 890, 890
+  offset: 314, 459
+  index: -1

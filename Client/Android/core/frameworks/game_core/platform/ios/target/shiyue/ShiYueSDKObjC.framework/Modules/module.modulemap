@@ -1,0 +1,6 @@
+framework module ShiYueSDKObjC {
+  umbrella header "ShiYueSDKObjC.h"
+
+  export *
+  module * { export * }
+}

@@ -1,0 +1,164 @@
+#=============================================================================
+# SSZG 项目 .gitignore
+#
+# 原则：只保留源码与美术源文件（res/），排除所有编译/打包/运行时产物。
+# 说明：core/frameworks 下的 .so/.a/.jar 是引擎与第三方 SDK 的预编译库，
+#       属于构建依赖而非产物，必须入库，因此不做通配排除。
+#=============================================================================
+
+#-----------------------------------------------------------------------------
+# 1. 客户端打包产物
+#-----------------------------------------------------------------------------
+# APK / IPA / 渠道包
+*.apk
+*.aab
+*.ipa
+*.idsig
+*.keystore.jks
+
+# 打包中间目录（xxtea 加密后的 lua/res 会输出到这里）
+Client/Android/packed/
+Client/Android/ebin/
+Client/Android/build/
+Client/Android/out/
+
+# 客户端加密后的 lua 字节产物（源码是 .lua，.luac 由 Tools/xxtea_pack.py 生成）
+*.luac
+
+#-----------------------------------------------------------------------------
+# 2. Android / NDK 原生编译产物
+#-----------------------------------------------------------------------------
+Client/Android/core/frameworks/**/proj.android/obj/
+Client/Android/core/frameworks/**/proj.android/libs/**/libcocos2dlua.so
+Client/Android/core/frameworks/**/bin/
+Client/Android/core/frameworks/**/gen/
+Client/Android/runtime/Debug.win32/*.pdb
+Client/Android/runtime/Debug.win32/*.exp
+Client/Android/runtime/Debug.win32/*.lib
+Client/Android/runtime/Debug.win32/*.ilk
+**/jni/obj/
+**/jniLibs/
+*.o
+*.obj
+*.d
+*.pdb
+*.ilk
+*.exp
+
+#-----------------------------------------------------------------------------
+# 3. Erlang 编译产物
+#-----------------------------------------------------------------------------
+# 各层 ebin（Server/Core|Data|CombatEngine|Business、Gen/Data、Gen/Proto）
+Server/Core/ebin/
+Server/Data/ebin/
+Server/CombatEngine/ebin/
+Server/Business/ebin/
+Server/ebin_all/*.beam
+Gen/Data/ebin/
+Gen/Proto/ebin/
+*.beam
+*.ez
+
+# Erlang 崩溃转储与行为记录
+erl_crash.dump
+*.crashdump
+
+#-----------------------------------------------------------------------------
+# 4. 发布产物
+#-----------------------------------------------------------------------------
+Release/
+Output/
+
+#-----------------------------------------------------------------------------
+# 5. 服务端运行时数据（节点目录 /data/zone 的本地副本）
+#-----------------------------------------------------------------------------
+# dets 数据库
+*.dets
+*.DAT
+*.DETS
+
+# 运行时目录
+**/dets/
+**/lager_log/
+**/log_file/
+**/log_eflame/
+**/combat_replay/
+**/screenlog.*
+
+# Erlang lager 日志
+*.log
+*.log.*
+
+# 业务埋点日志（log_proc / log_file 产出）
+**/log/[0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9]/
+
+# 节点运行时文件
+env.cfg
+env.dets
+run/node.pid
+run/start.sh
+run/ctl.lock
+
+#-----------------------------------------------------------------------------
+# 6. 构建状态与临时文件
+#-----------------------------------------------------------------------------
+.build_status
+*.tmp
+*.temp
+*.swp
+*~
+*.bak
+*.orig
+*.rej
+*.ipbak
+*.golden
+*.pyc
+__pycache__/
+
+# 打包/同步过程中的临时目录
+_sync/
+_tmp/
+.tmp/
+
+#-----------------------------------------------------------------------------
+# 7. 本地环境与凭据（避免误提交私有配置）
+#-----------------------------------------------------------------------------
+# SSH 凭据（含明文主机密码）
+Tools/SSH/*.conf
+Tools/SSH/.scan_result
+
+# 本地渲染出的节点配置
+/data/zone/
+
+# IDE / 编辑器
+.idea/
+.vscode/
+*.iml
+*.sublime-*
+.cproject
+.project
+.settings/
+
+# 操作系统
+.DS_Store
+Thumbs.db
+desktop.ini
+
+#-----------------------------------------------------------------------------
+# 8. 日志与诊断文件
+#-----------------------------------------------------------------------------
+*.md5
+*.sha1
+*.tar.gz
+*.tgz
+
+#-----------------------------------------------------------------------------
+# 9. 保留说明（不做排除，仅备忘）
+#-----------------------------------------------------------------------------
+# 以下虽然"像产物"，但属于构建依赖/运行环境，必须入库：
+#   Client/Android/core/frameworks/**/*.so|*.a|*.jar   引擎与第三方 SDK 预编译库
+#   Client/Android/runtime/Debug.win32/*                Windows 模拟器运行时依赖
+#   Client/Android/res/**                              美术源文件（spine/csb/png/mp3）
+#   Data/Xml/xml_gy/**                                 策划配表源（SpreadsheetML）
+#   Server/Data/src/**                                 由 Gen Data 生成，但属可复现源码
+#   Gen/Data/cfg/**  Gen/Proto/cfg/**                  生成器配方（手写）
